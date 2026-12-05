@@ -1,0 +1,6 @@
+{
+  "name": "iDent — Премиальная стоматология с 3D-атласом",
+  "description": "Интерактивная цифровая стоматология iDent: 3D-модель челюсти с анатомическим разбором каждого зуба, расчёт стоимости, онлайн-запись.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
